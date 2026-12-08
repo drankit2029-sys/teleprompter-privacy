@@ -11,8 +11,8 @@ Contact: Noxedus2008@gmail.com
 
 A single static `index.html` with no build step, external fonts, images,
 analytics, cookies, or third-party requests. The visual language mirrors the
-app's neo-brutalist theme (paper, ink, teal, magenta, gold, hard offset
-shadows).
+app's Clean Light / Clean Dark themes, with a system-preference-aware dark
+mode toggle.
 
 - Responsive from 320 px phones through 4K and ultrawide displays.
 - Collapsible contents on phones and short landscape screens; sticky,
